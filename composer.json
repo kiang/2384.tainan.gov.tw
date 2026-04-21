@@ -1,0 +1,8 @@
+{
+    "name": "kiang/tainan-bus",
+    "description": "Tainan Bus Route Data Scraper",
+    "type": "project",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
