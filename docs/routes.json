@@ -1,0 +1,2869 @@
+[
+    {
+        "route_id": "1009",
+        "route_name": "9路",
+        "type": "市區公車",
+        "departure": "臺南轉運站",
+        "destination": "東溪埔寮福安宮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "100902",
+                "sub_route_name": "東溪埔寮福安宮發車"
+            },
+            {
+                "sub_route_id": "100912",
+                "sub_route_name": "東溪埔寮福安宮發車(9人小巴)"
+            },
+            {
+                "sub_route_id": "100914",
+                "sub_route_name": "東溪埔寮福安宮發車[繞公親里](9人小巴)"
+            },
+            {
+                "sub_route_id": "100916",
+                "sub_route_name": "東溪埔寮福安宮發車[繞公親里]"
+            }
+        ]
+    },
+    {
+        "route_id": "1010",
+        "route_name": "10路",
+        "type": "市區公車",
+        "departure": "臺南轉運站",
+        "destination": "鹿耳門天后宮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101002",
+                "sub_route_name": "往臺南轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1020",
+        "route_name": "20路",
+        "type": "市區公車",
+        "departure": "仁德轉運站",
+        "destination": "安南醫院",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "102002",
+                "sub_route_name": "安南醫院發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1032",
+        "route_name": "32路",
+        "type": "市區公車",
+        "departure": "原住民文化會館",
+        "destination": "高鐵台南站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "103202",
+                "sub_route_name": "到原住民文化會館"
+            }
+        ]
+    },
+    {
+        "route_id": "1033",
+        "route_name": "33 關子嶺線",
+        "type": "觀光公車",
+        "departure": "高鐵嘉義站",
+        "destination": "關子嶺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "103302",
+                "sub_route_name": "往高鐵嘉義站"
+            }
+        ]
+    },
+    {
+        "route_id": "1055",
+        "route_name": "菱波官田線",
+        "type": "觀光公車",
+        "departure": "新營",
+        "destination": "善化轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "105502",
+                "sub_route_name": "往新營站"
+            }
+        ]
+    },
+    {
+        "route_id": "1070",
+        "route_name": "70路",
+        "type": "市區公車",
+        "departure": "70左",
+        "destination": "70右",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "107002",
+                "sub_route_name": "環線[先繞健康路]"
+            }
+        ]
+    },
+    {
+        "route_id": "1077",
+        "route_name": "77路",
+        "type": "市區公車",
+        "departure": "原住民文化會館",
+        "destination": "仁德轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "107702",
+                "sub_route_name": "往原住民文化會館"
+            }
+        ]
+    },
+    {
+        "route_id": "1098",
+        "route_name": "98路",
+        "type": "觀光公車",
+        "departure": "臺南轉運站",
+        "destination": "七股鹽山",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "109812",
+                "sub_route_name": "七股鹽山發車"
+            },
+            {
+                "sub_route_id": "109802",
+                "sub_route_name": "觀夕平台發車"
+            },
+            {
+                "sub_route_id": "109822",
+                "sub_route_name": "黑面琵鷺賞鳥亭往七股鹽山"
+            }
+        ]
+    },
+    {
+        "route_id": "1100",
+        "route_name": "綠幹線",
+        "type": "綠線",
+        "departure": "臺南轉運站",
+        "destination": "玉井站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110002",
+                "sub_route_name": "往臺南"
+            },
+            {
+                "sub_route_id": "110012",
+                "sub_route_name": "新化往臺南"
+            },
+            {
+                "sub_route_id": "110022",
+                "sub_route_name": "玉井往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1101",
+        "route_name": "綠1",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "善化轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110102",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1102",
+        "route_name": "綠2",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "山上",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110202",
+                "sub_route_name": "山上市場發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1103",
+        "route_name": "綠3",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "善化轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110302",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1104",
+        "route_name": "綠4",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "善化轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110402",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1105",
+        "route_name": "綠5",
+        "type": "綠線",
+        "departure": "永康火車站",
+        "destination": "大社",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110502",
+                "sub_route_name": "往永康"
+            }
+        ]
+    },
+    {
+        "route_id": "1106",
+        "route_name": "綠6",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "大社",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110602",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1107",
+        "route_name": "綠7",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "新市大社",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "110702",
+                "sub_route_name": "大社發車"
+            },
+            {
+                "sub_route_id": "110712",
+                "sub_route_name": "新市火車站發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1110",
+        "route_name": "綠10",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "山上",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111002",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1111",
+        "route_name": "綠11",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "善化轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111102",
+                "sub_route_name": "往新化"
+            }
+        ]
+    },
+    {
+        "route_id": "1112",
+        "route_name": "綠12",
+        "type": "綠線",
+        "departure": "臺南、新化",
+        "destination": "南化玉山",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111202",
+                "sub_route_name": "往新化"
+            },
+            {
+                "sub_route_id": "111212",
+                "sub_route_name": "南化往新化"
+            },
+            {
+                "sub_route_id": "111222",
+                "sub_route_name": "南化到左鎮"
+            },
+            {
+                "sub_route_id": "111232",
+                "sub_route_name": "南化往臺南"
+            }
+        ]
+    },
+    {
+        "route_id": "1113",
+        "route_name": "綠13",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "左鎮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111302",
+                "sub_route_name": "左鎮發車"
+            },
+            {
+                "sub_route_id": "111312",
+                "sub_route_name": "慈蓮寺發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1114",
+        "route_name": "綠14",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "九層嶺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111402",
+                "sub_route_name": "往新化"
+            },
+            {
+                "sub_route_id": "111422",
+                "sub_route_name": "往新化(小黃公車)"
+            },
+            {
+                "sub_route_id": "111432",
+                "sub_route_name": "往新化(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1115",
+        "route_name": "綠15",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "五甲勢",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111502",
+                "sub_route_name": "往新化"
+            },
+            {
+                "sub_route_id": "111512",
+                "sub_route_name": "往新化(小黃公車)"
+            },
+            {
+                "sub_route_id": "111522",
+                "sub_route_name": "往新化(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1116",
+        "route_name": "綠16",
+        "type": "綠線",
+        "departure": "新化",
+        "destination": "關廟、高鐵台南站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111602",
+                "sub_route_name": "關廟國中發車"
+            },
+            {
+                "sub_route_id": "111612",
+                "sub_route_name": "關廟國中發車[繞統一花園]"
+            },
+            {
+                "sub_route_id": "111622",
+                "sub_route_name": "歸仁發車"
+            },
+            {
+                "sub_route_id": "111632",
+                "sub_route_name": "高鐵台南站發車"
+            },
+            {
+                "sub_route_id": "111642",
+                "sub_route_name": "高鐵台南站發車[繞湯山營區]"
+            }
+        ]
+    },
+    {
+        "route_id": "1117",
+        "route_name": "綠17",
+        "type": "綠線",
+        "departure": "安工區",
+        "destination": "新化",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "111702",
+                "sub_route_name": "往安工區"
+            }
+        ]
+    },
+    {
+        "route_id": "1120",
+        "route_name": "綠20",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "永興吊橋",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112002",
+                "sub_route_name": "往玉井"
+            },
+            {
+                "sub_route_id": "112022",
+                "sub_route_name": "往玉井(小黃公車)"
+            },
+            {
+                "sub_route_id": "112032",
+                "sub_route_name": "往玉井(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1121",
+        "route_name": "綠21",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "龜丹油礦",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112112",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1122",
+        "route_name": "綠22",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "梅嶺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112202",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1123",
+        "route_name": "綠23",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "雙溪",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112302",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1124",
+        "route_name": "綠24",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "曾文水庫",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112402",
+                "sub_route_name": "曾文管理局發車"
+            },
+            {
+                "sub_route_id": "112412",
+                "sub_route_name": "關景樓發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1125",
+        "route_name": "綠25",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "大埔",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112502",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1126",
+        "route_name": "綠26",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "甲仙",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112602",
+                "sub_route_name": "往玉井"
+            },
+            {
+                "sub_route_id": "112612",
+                "sub_route_name": "往玉井[繞體育公園]"
+            }
+        ]
+    },
+    {
+        "route_id": "1127",
+        "route_name": "綠27",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "南化",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112702",
+                "sub_route_name": "茄苳橋發車"
+            },
+            {
+                "sub_route_id": "112732",
+                "sub_route_name": "南化公所發車[繞茅埔]"
+            },
+            {
+                "sub_route_id": "112742",
+                "sub_route_name": "茄苳橋發車[繞體育公園]"
+            }
+        ]
+    },
+    {
+        "route_id": "1129",
+        "route_name": "綠29",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "木瓜坑",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112902",
+                "sub_route_name": "往玉井"
+            },
+            {
+                "sub_route_id": "112912",
+                "sub_route_name": "往玉井[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1130",
+        "route_name": "綠30",
+        "type": "綠線",
+        "departure": "左鎮",
+        "destination": "澄山國小",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "113002",
+                "sub_route_name": "往左鎮國中"
+            },
+            {
+                "sub_route_id": "113012",
+                "sub_route_name": "往左鎮國中[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1131",
+        "route_name": "綠31",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "竹湖",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "113102",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1132",
+        "route_name": "綠32",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "石牌清水寺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "113202",
+                "sub_route_name": "往玉井站"
+            },
+            {
+                "sub_route_id": "113212",
+                "sub_route_name": "往玉井站[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1200",
+        "route_name": "藍幹線",
+        "type": "藍線",
+        "departure": "安工區",
+        "destination": "佳里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "120002",
+                "sub_route_name": "往安工區"
+            }
+        ]
+    },
+    {
+        "route_id": "1201",
+        "route_name": "藍1",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "南鯤鯓",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "120102",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1202",
+        "route_name": "藍2",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "南鯤鯓",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "120202",
+                "sub_route_name": "南鯤鯓發車"
+            },
+            {
+                "sub_route_id": "120212",
+                "sub_route_name": "南鯤鯓發車[不繞井仔腳]"
+            },
+            {
+                "sub_route_id": "120242",
+                "sub_route_name": "南鯤鯓發車[不繞井仔腳繞蘆竹溝]"
+            }
+        ]
+    },
+    {
+        "route_id": "1203",
+        "route_name": "藍3",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "蘆竹溝",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "120302",
+                "sub_route_name": "蘆竹溝發車"
+            },
+            {
+                "sub_route_id": "120312",
+                "sub_route_name": "學甲發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1204",
+        "route_name": "藍4",
+        "type": "藍線",
+        "departure": "學甲",
+        "destination": "南鯤鯓",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "120402",
+                "sub_route_name": "南鯤鯓發車"
+            },
+            {
+                "sub_route_id": "120412",
+                "sub_route_name": "南鯤鯓發車[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1210",
+        "route_name": "藍10",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "將軍漁港",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "121002",
+                "sub_route_name": "將軍漁港發車"
+            },
+            {
+                "sub_route_id": "121022",
+                "sub_route_name": "馬沙溝發車[區間]"
+            },
+            {
+                "sub_route_id": "121032",
+                "sub_route_name": "將軍漁港發車[繞中社]"
+            }
+        ]
+    },
+    {
+        "route_id": "1211",
+        "route_name": "藍11",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "青鯤鯓",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "121102",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1213",
+        "route_name": "藍13",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "西寮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "121302",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1214",
+        "route_name": "藍14",
+        "type": "藍線",
+        "departure": "學甲",
+        "destination": "奇美佳里分院",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "121402",
+                "sub_route_name": "奇美佳里分院發車"
+            },
+            {
+                "sub_route_id": "121412",
+                "sub_route_name": "奇美佳里分院發車[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1215",
+        "route_name": "藍15",
+        "type": "藍線",
+        "departure": "漚汪",
+        "destination": "佳里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "121502",
+                "sub_route_name": "佳里站發車"
+            },
+            {
+                "sub_route_id": "121512",
+                "sub_route_name": "佳里站發車[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1220",
+        "route_name": "藍20",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "馬沙溝遊憩區",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122002",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1221",
+        "route_name": "藍21",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "九塊厝",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122102",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1222",
+        "route_name": "藍22",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "九塊厝",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122202",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1223",
+        "route_name": "藍23",
+        "type": "藍線",
+        "departure": "安工區",
+        "destination": "九塊厝",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122302",
+                "sub_route_name": "往安工區"
+            }
+        ]
+    },
+    {
+        "route_id": "1224",
+        "route_name": "藍24",
+        "type": "藍線",
+        "departure": "安工區",
+        "destination": "青草里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122402",
+                "sub_route_name": "青草里發車"
+            },
+            {
+                "sub_route_id": "122412",
+                "sub_route_name": "土城子發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1225",
+        "route_name": "藍25",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "科工區",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1226",
+        "route_name": "藍26",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "篤加里",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1227",
+        "route_name": "藍27",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "溪南里寶龍宮",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1228",
+        "route_name": "藍28",
+        "type": "藍線",
+        "departure": "佳里",
+        "destination": "佳里榮民之家",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122802",
+                "sub_route_name": "佳里榮民之家發車"
+            },
+            {
+                "sub_route_id": "122812",
+                "sub_route_name": "佳里榮民之家發車[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1229",
+        "route_name": "藍29",
+        "type": "藍線",
+        "departure": "西港",
+        "destination": "奇美佳里分院",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "122902",
+                "sub_route_name": "往西港"
+            }
+        ]
+    },
+    {
+        "route_id": "1230",
+        "route_name": "藍30",
+        "type": "藍線",
+        "departure": "西港",
+        "destination": "佳里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "123002",
+                "sub_route_name": "往西港"
+            },
+            {
+                "sub_route_id": "123012",
+                "sub_route_name": "往西港[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1300",
+        "route_name": "棕幹線",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "佳里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130002",
+                "sub_route_name": "佳里發車"
+            },
+            {
+                "sub_route_id": "130012",
+                "sub_route_name": "佳里發車[繞麻油寮]"
+            },
+            {
+                "sub_route_id": "130022",
+                "sub_route_name": "鹽水發車"
+            },
+            {
+                "sub_route_id": "130062",
+                "sub_route_name": "學甲公所發車[繞麻油寮]"
+            },
+            {
+                "sub_route_id": "130082",
+                "sub_route_name": "大埔路口發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1301",
+        "route_name": "棕1",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "雙春、北門",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130102",
+                "sub_route_name": "雙春發車"
+            },
+            {
+                "sub_route_id": "130112",
+                "sub_route_name": "雙春濱海遊憩區發車"
+            },
+            {
+                "sub_route_id": "130142",
+                "sub_route_name": "北門國中發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1302",
+        "route_name": "棕2",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "下中",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130202",
+                "sub_route_name": "往新營"
+            },
+            {
+                "sub_route_id": "130212",
+                "sub_route_name": "往新營[繞鹽水上帝廟]"
+            },
+            {
+                "sub_route_id": "130222",
+                "sub_route_name": "到新營[繞新營醫院(小黃公車)、鹽水上帝廟](小黃公車)"
+            },
+            {
+                "sub_route_id": "130232",
+                "sub_route_name": "到新營[繞新營醫院、鹽水上帝廟](小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1303",
+        "route_name": "棕3",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "坔頭港里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130302",
+                "sub_route_name": "往新營"
+            }
+        ]
+    },
+    {
+        "route_id": "1304",
+        "route_name": "棕4",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "朴子",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130402",
+                "sub_route_name": "往新營"
+            }
+        ]
+    },
+    {
+        "route_id": "1305",
+        "route_name": "棕5",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "好美里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130502",
+                "sub_route_name": "往新營"
+            }
+        ]
+    },
+    {
+        "route_id": "1306",
+        "route_name": "棕6",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "布袋遊客中心",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "130602",
+                "sub_route_name": "布袋遊客中心發車"
+            },
+            {
+                "sub_route_id": "130612",
+                "sub_route_name": "布袋商港發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1310",
+        "route_name": "棕10",
+        "type": "棕線",
+        "departure": "學甲",
+        "destination": "麻豆",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "131002",
+                "sub_route_name": "往學甲"
+            }
+        ]
+    },
+    {
+        "route_id": "1311",
+        "route_name": "棕11",
+        "type": "棕線",
+        "departure": "學甲",
+        "destination": "頑皮世界",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "131102",
+                "sub_route_name": "往學甲"
+            }
+        ]
+    },
+    {
+        "route_id": "1400",
+        "route_name": "橘幹線",
+        "type": "橘線",
+        "departure": "佳里",
+        "destination": "玉井",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140002",
+                "sub_route_name": "往佳里"
+            },
+            {
+                "sub_route_id": "140022",
+                "sub_route_name": "往佳里(颱風區間)"
+            }
+        ]
+    },
+    {
+        "route_id": "1401",
+        "route_name": "橘1",
+        "type": "橘線",
+        "departure": "善化轉運站",
+        "destination": "蒙正",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140102",
+                "sub_route_name": "往善化"
+            }
+        ]
+    },
+    {
+        "route_id": "1402",
+        "route_name": "橘2",
+        "type": "橘線",
+        "departure": "胡厝寮",
+        "destination": "大內",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140202",
+                "sub_route_name": "往胡厝寮"
+            }
+        ]
+    },
+    {
+        "route_id": "1403",
+        "route_name": "橘3",
+        "type": "橘線",
+        "departure": "善化轉運站",
+        "destination": "和順、臺南",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140302",
+                "sub_route_name": "和順轉運站發車"
+            },
+            {
+                "sub_route_id": "140312",
+                "sub_route_name": "臺南轉運站發車[繞中榮里]"
+            },
+            {
+                "sub_route_id": "140322",
+                "sub_route_name": "臺南轉運站發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1404",
+        "route_name": "橘4",
+        "type": "橘線",
+        "departure": "善化轉運站",
+        "destination": "烏山頭水庫",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140402",
+                "sub_route_name": "往善化"
+            }
+        ]
+    },
+    {
+        "route_id": "1405",
+        "route_name": "橘5",
+        "type": "橘線",
+        "departure": "善化轉運站",
+        "destination": "六甲",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140502",
+                "sub_route_name": "往善化"
+            }
+        ]
+    },
+    {
+        "route_id": "1406",
+        "route_name": "橘6",
+        "type": "橘線",
+        "departure": "隆田火車站",
+        "destination": "臺南藝術大學",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140602",
+                "sub_route_name": "臺南藝術大學(漢寶德紀念館)發車"
+            },
+            {
+                "sub_route_id": "140604",
+                "sub_route_name": "臺南藝術大學(漢寶德紀念館)發車[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1409",
+        "route_name": "橘9",
+        "type": "橘線",
+        "departure": "佳里",
+        "destination": "高鐵嘉義站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140902",
+                "sub_route_name": "往佳里"
+            }
+        ]
+    },
+    {
+        "route_id": "1410",
+        "route_name": "橘10",
+        "type": "橘線",
+        "departure": "大地莊園",
+        "destination": "臺南藝術大學",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141002",
+                "sub_route_name": "南藝大發車"
+            },
+            {
+                "sub_route_id": "141012",
+                "sub_route_name": "隆田火車站發車"
+            },
+            {
+                "sub_route_id": "141022",
+                "sub_route_name": "隆田火車站往麻豆"
+            },
+            {
+                "sub_route_id": "141032",
+                "sub_route_name": "六甲往麻豆"
+            },
+            {
+                "sub_route_id": "141042",
+                "sub_route_name": "六甲發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1411",
+        "route_name": "橘11",
+        "type": "橘線",
+        "departure": "麻豆、下營",
+        "destination": "和順臺南",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141102",
+                "sub_route_name": "西港往麻豆"
+            },
+            {
+                "sub_route_id": "141112",
+                "sub_route_name": "安南醫院往下營公所"
+            },
+            {
+                "sub_route_id": "141122",
+                "sub_route_name": "臺南轉運站往下營公所"
+            }
+        ]
+    },
+    {
+        "route_id": "1412",
+        "route_name": "橘12",
+        "type": "橘線",
+        "departure": "麻豆",
+        "destination": "臺南",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141202",
+                "sub_route_name": "往麻豆"
+            },
+            {
+                "sub_route_id": "141212",
+                "sub_route_name": "往麻豆[繞三舍中安宮]"
+            }
+        ]
+    },
+    {
+        "route_id": "1413",
+        "route_name": "橘13",
+        "type": "橘線",
+        "departure": "臺南轉運站",
+        "destination": "麻豆轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141302",
+                "sub_route_name": "往臺南轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1414",
+        "route_name": "橘14",
+        "type": "橘線",
+        "departure": "麻豆轉運站",
+        "destination": "陽光大道",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141402",
+                "sub_route_name": "南科園區發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1420",
+        "route_name": "橘20",
+        "type": "橘線",
+        "departure": "大內",
+        "destination": "玉井",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "142002",
+                "sub_route_name": "往大內"
+            }
+        ]
+    },
+    {
+        "route_id": "1421",
+        "route_name": "橘21",
+        "type": "橘線",
+        "departure": "玉井",
+        "destination": "其子瓦、大內區公所",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "142122",
+                "sub_route_name": "往玉井站"
+            },
+            {
+                "sub_route_id": "142132",
+                "sub_route_name": "往玉井站[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1500",
+        "route_name": "黃幹線",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "新營、麻豆",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150002",
+                "sub_route_name": "往白河"
+            },
+            {
+                "sub_route_id": "150012",
+                "sub_route_name": "新營往白河"
+            },
+            {
+                "sub_route_id": "150032",
+                "sub_route_name": "往白河[繞白河商工]"
+            },
+            {
+                "sub_route_id": "150042",
+                "sub_route_name": "到新營"
+            },
+            {
+                "sub_route_id": "150062",
+                "sub_route_name": "新營往蘭花園區"
+            },
+            {
+                "sub_route_id": "150072",
+                "sub_route_name": "新營往白河[繞白河商工]"
+            }
+        ]
+    },
+    {
+        "route_id": "1501",
+        "route_name": "黃1",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "柳營六甲",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150102",
+                "sub_route_name": "六甲往新營"
+            },
+            {
+                "sub_route_id": "150112",
+                "sub_route_name": "南藝大往新營"
+            },
+            {
+                "sub_route_id": "150122",
+                "sub_route_name": "六甲往新營轉運站"
+            },
+            {
+                "sub_route_id": "150132",
+                "sub_route_name": "南藝大往新營轉運站"
+            },
+            {
+                "sub_route_id": "150142",
+                "sub_route_name": "六甲往新營[繞落羽松]"
+            },
+            {
+                "sub_route_id": "150152",
+                "sub_route_name": "南藝大往新營[繞落羽松]"
+            },
+            {
+                "sub_route_id": "150162",
+                "sub_route_name": "南藝大往新營轉運站[繞落羽松]"
+            },
+            {
+                "sub_route_id": "150172",
+                "sub_route_name": "南藝大往新營轉運站[繞新榮中學綜合大樓]"
+            }
+        ]
+    },
+    {
+        "route_id": "1502",
+        "route_name": "黃2",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "王爺宮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150202",
+                "sub_route_name": "王爺宮往新營站"
+            },
+            {
+                "sub_route_id": "150212",
+                "sub_route_name": "王爺宮往新營站[繞南分院]"
+            },
+            {
+                "sub_route_id": "250212",
+                "sub_route_name": "往林鳳營火車站(小黃公車)[不繞林鳳營]"
+            },
+            {
+                "sub_route_id": "150222",
+                "sub_route_name": "西口小瑞士往新營站[繞南分院]"
+            },
+            {
+                "sub_route_id": "250222",
+                "sub_route_name": "往林鳳營火車站(小黃公車)[僅供預約]"
+            },
+            {
+                "sub_route_id": "250232",
+                "sub_route_name": "往林鳳營火車站(小黃公車)[僅供預約]"
+            },
+            {
+                "sub_route_id": "150292",
+                "sub_route_name": "往林鳳營火車站(小黃公車)[不繞林鳳營]"
+            }
+        ]
+    },
+    {
+        "route_id": "1503",
+        "route_name": "黃3",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "果毅後",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150302",
+                "sub_route_name": "果毅後廟前往新營站"
+            },
+            {
+                "sub_route_id": "150312",
+                "sub_route_name": "德元埤往新營站"
+            },
+            {
+                "sub_route_id": "150322",
+                "sub_route_name": "果毅後廟前往新營站[繞柳營科工區]"
+            },
+            {
+                "sub_route_id": "150332",
+                "sub_route_name": "果毅後廟前往新營轉運站"
+            },
+            {
+                "sub_route_id": "150342",
+                "sub_route_name": "德元埤往新營轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1504",
+        "route_name": "黃4",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "六甲",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150402",
+                "sub_route_name": "珊瑚路往新營站"
+            },
+            {
+                "sub_route_id": "150412",
+                "sub_route_name": "珊瑚路到新營站[繞柳營奇美醫院]"
+            },
+            {
+                "sub_route_id": "150422",
+                "sub_route_name": "珊瑚路往新營轉運站[繞柳營奇美醫院]"
+            }
+        ]
+    },
+    {
+        "route_id": "1505",
+        "route_name": "黃5",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "麻豆國中",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150502",
+                "sub_route_name": "麻豆國中發車"
+            },
+            {
+                "sub_route_id": "150542",
+                "sub_route_name": "下營廟前發車(小黃公車)"
+            },
+            {
+                "sub_route_id": "150552",
+                "sub_route_name": "下營廟前發車[(繞新營醫院(小黃公車)](小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1506",
+        "route_name": "黃6",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "後壁",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150602",
+                "sub_route_name": "後壁區公所往新營站"
+            },
+            {
+                "sub_route_id": "150612",
+                "sub_route_name": "白沙屯往新營站"
+            },
+            {
+                "sub_route_id": "150642",
+                "sub_route_name": "後壁區公所往新營轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1507",
+        "route_name": "黃7",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "青山",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150702",
+                "sub_route_name": "青山往新營站"
+            },
+            {
+                "sub_route_id": "150802",
+                "sub_route_name": "青山往新營轉運站"
+            },
+            {
+                "sub_route_id": "150722",
+                "sub_route_name": "仙公廟往新營站"
+            },
+            {
+                "sub_route_id": "150822",
+                "sub_route_name": "仙公廟往新營轉運站[繞仙公廟]"
+            },
+            {
+                "sub_route_id": "150762",
+                "sub_route_name": "新營站往東山[不繞枋子林]"
+            },
+            {
+                "sub_route_id": "150772",
+                "sub_route_name": "東山往新營站"
+            },
+            {
+                "sub_route_id": "150782",
+                "sub_route_name": "往新營[繞水雲里]"
+            },
+            {
+                "sub_route_id": "150882",
+                "sub_route_name": "往新營轉運站[繞水雲里]"
+            }
+        ]
+    },
+    {
+        "route_id": "1509",
+        "route_name": "黃9",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "高鐵嘉義站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150902",
+                "sub_route_name": "高鐵嘉義站發車"
+            },
+            {
+                "sub_route_id": "150912",
+                "sub_route_name": "高鐵嘉義站發車[不繞民治中心]"
+            },
+            {
+                "sub_route_id": "150922",
+                "sub_route_name": "故宮南院(本館)發車"
+            },
+            {
+                "sub_route_id": "150932",
+                "sub_route_name": "故宮南院發車[不繞民治中心]"
+            }
+        ]
+    },
+    {
+        "route_id": "1510",
+        "route_name": "黃10",
+        "type": "黃線",
+        "departure": "後壁",
+        "destination": "六重溪",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151002",
+                "sub_route_name": "往泰安宮"
+            },
+            {
+                "sub_route_id": "151012",
+                "sub_route_name": "往泰安宮[繞白河國中]"
+            },
+            {
+                "sub_route_id": "151022",
+                "sub_route_name": "往白河"
+            },
+            {
+                "sub_route_id": "151042",
+                "sub_route_name": "白河往泰安宮"
+            }
+        ]
+    },
+    {
+        "route_id": "1511",
+        "route_name": "黃11",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "青山",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151102",
+                "sub_route_name": "青山往白河"
+            },
+            {
+                "sub_route_id": "151142",
+                "sub_route_name": "青山往白河[繞嶺南里]"
+            },
+            {
+                "sub_route_id": "151152",
+                "sub_route_name": "青山往白河商工[繞嶺南里]"
+            },
+            {
+                "sub_route_id": "151162",
+                "sub_route_name": "科尾往白河[繞嶺南里]"
+            }
+        ]
+    },
+    {
+        "route_id": "1512",
+        "route_name": "黃12",
+        "type": "黃線",
+        "departure": "白河、新營",
+        "destination": "關子嶺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151202",
+                "sub_route_name": "往白河"
+            },
+            {
+                "sub_route_id": "151212",
+                "sub_route_name": "關子嶺往新營站"
+            }
+        ]
+    },
+    {
+        "route_id": "1513",
+        "route_name": "黃13",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "南寮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151302",
+                "sub_route_name": "南寮往白河"
+            },
+            {
+                "sub_route_id": "151312",
+                "sub_route_name": "南寮往白河國中"
+            },
+            {
+                "sub_route_id": "151322",
+                "sub_route_name": "到白河"
+            }
+        ]
+    },
+    {
+        "route_id": "1514",
+        "route_name": "黃14",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "三層崎",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151402",
+                "sub_route_name": "三層崎發車"
+            },
+            {
+                "sub_route_id": "151422",
+                "sub_route_name": "林子內教會發車"
+            }
+        ]
+    },
+    {
+        "route_id": "1515",
+        "route_name": "黃15",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "蓮花公園",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151502",
+                "sub_route_name": "往白河"
+            },
+            {
+                "sub_route_id": "151532",
+                "sub_route_name": "往白河(小黃公車)"
+            },
+            {
+                "sub_route_id": "151542",
+                "sub_route_name": "往白河(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1516",
+        "route_name": "黃16",
+        "type": "黃線",
+        "departure": "白河國中",
+        "destination": "隆田",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151602",
+                "sub_route_name": "往白河國中"
+            }
+        ]
+    },
+    {
+        "route_id": "1520",
+        "route_name": "黃20",
+        "type": "黃線",
+        "departure": "麻豆",
+        "destination": "林鳳營",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "152002",
+                "sub_route_name": "往麻豆"
+            },
+            {
+                "sub_route_id": "152012",
+                "sub_route_name": "往麻豆(小黃公車)"
+            }
+        ]
+    },
+    {
+        "route_id": "1521",
+        "route_name": "黃21",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "白沙屯",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "152102",
+                "sub_route_name": "往新營"
+            },
+            {
+                "sub_route_id": "152112",
+                "sub_route_name": "往新營[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1522",
+        "route_name": "黃22",
+        "type": "黃線",
+        "departure": "新營",
+        "destination": "東山區衛生所",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "152202",
+                "sub_route_name": "往新營"
+            },
+            {
+                "sub_route_id": "152212",
+                "sub_route_name": "往新營[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1600",
+        "route_name": "紅幹線",
+        "type": "紅線",
+        "departure": "安工區",
+        "destination": "關廟、龍崎",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "160002",
+                "sub_route_name": "關廟發車"
+            },
+            {
+                "sub_route_id": "160012",
+                "sub_route_name": "龍崎發車"
+            },
+            {
+                "sub_route_id": "160032",
+                "sub_route_name": "龍崎發車[繞新豐高中]"
+            }
+        ]
+    },
+    {
+        "route_id": "1601",
+        "route_name": "紅1",
+        "type": "紅線",
+        "departure": "臺南轉運站",
+        "destination": "關廟",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "160102",
+                "sub_route_name": "往臺南"
+            }
+        ]
+    },
+    {
+        "route_id": "1602",
+        "route_name": "紅2",
+        "type": "紅線",
+        "departure": "臺南轉運站",
+        "destination": "關廟",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "160202",
+                "sub_route_name": "往臺南轉運站"
+            },
+            {
+                "sub_route_id": "160212",
+                "sub_route_name": "往西門健康立體停車場"
+            }
+        ]
+    },
+    {
+        "route_id": "1603",
+        "route_name": "紅3",
+        "type": "紅線",
+        "departure": "臺南轉運站",
+        "destination": "關廟",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "160302",
+                "sub_route_name": "往臺南轉運站"
+            },
+            {
+                "sub_route_id": "160322",
+                "sub_route_name": "往臺南轉運站[經長榮大學]"
+            },
+            {
+                "sub_route_id": "160332",
+                "sub_route_name": "到臺南轉運站[經文賢德成路口]"
+            }
+        ]
+    },
+    {
+        "route_id": "1604",
+        "route_name": "紅4",
+        "type": "紅線",
+        "departure": "臺南轉運站",
+        "destination": "奇美博物館",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "160402",
+                "sub_route_name": "往臺南轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1610",
+        "route_name": "紅10",
+        "type": "紅線",
+        "departure": "關廟",
+        "destination": "奇美醫院",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "161002",
+                "sub_route_name": "往關廟"
+            },
+            {
+                "sub_route_id": "161012",
+                "sub_route_name": "往關廟[繞烏竹里]"
+            },
+            {
+                "sub_route_id": "161014",
+                "sub_route_name": "往關廟[繞大灣高中]"
+            },
+            {
+                "sub_route_id": "161016",
+                "sub_route_name": "往關廟[繞大灣高中、烏竹里]"
+            }
+        ]
+    },
+    {
+        "route_id": "1611",
+        "route_name": "紅11",
+        "type": "紅線",
+        "departure": "關廟國中",
+        "destination": "牛埔農塘",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "161112",
+                "sub_route_name": "往關廟國中(小黃公車)"
+            },
+            {
+                "sub_route_id": "161132",
+                "sub_route_name": "往關廟國中(小黃公車)(區間)"
+            }
+        ]
+    },
+    {
+        "route_id": "1613",
+        "route_name": "紅13",
+        "type": "紅線",
+        "departure": "關廟",
+        "destination": "阿蓮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "161302",
+                "sub_route_name": "往關廟"
+            },
+            {
+                "sub_route_id": "161312",
+                "sub_route_name": "往關廟(小黃公車)"
+            },
+            {
+                "sub_route_id": "161322",
+                "sub_route_name": "往關廟(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1614",
+        "route_name": "紅14",
+        "type": "紅線",
+        "departure": "關廟",
+        "destination": "長榮大學",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "161402",
+                "sub_route_name": "往關廟轉運站"
+            },
+            {
+                "sub_route_id": "161412",
+                "sub_route_name": "往關廟轉運站(經沙崙綠能宅)"
+            }
+        ]
+    },
+    {
+        "route_id": "1702",
+        "route_name": "綠20-1",
+        "type": "綠線",
+        "departure": "玉井",
+        "destination": "虎頭山",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1704",
+        "route_name": "黃14-1",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "甘宅內角",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "170402",
+                "sub_route_name": "往白河"
+            }
+        ]
+    },
+    {
+        "route_id": "1706",
+        "route_name": "綠28",
+        "type": "綠線",
+        "departure": "左鎮",
+        "destination": "草山里活動中心",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "170602",
+                "sub_route_name": "往左鎮果菜市場"
+            },
+            {
+                "sub_route_id": "170612",
+                "sub_route_name": "往左鎮果菜市場[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1707",
+        "route_name": "黃10-1",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "檳榔腳",
+        "direction_type": "loop",
+        "sub_routes": [
+            {
+                "sub_route_id": "170701",
+                "sub_route_name": "黃10-1 小黃公車"
+            }
+        ]
+    },
+    {
+        "route_id": "1708",
+        "route_name": "黃12-1",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "大仙寺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "170802",
+                "sub_route_name": "往白河"
+            },
+            {
+                "sub_route_id": "170812",
+                "sub_route_name": "往白河[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1710",
+        "route_name": "紅12",
+        "type": "紅線",
+        "departure": "關廟國中",
+        "destination": "烏山頭",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "171002",
+                "sub_route_name": "往關廟國中"
+            }
+        ]
+    },
+    {
+        "route_id": "1712",
+        "route_name": "黃10-2",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "莿桐崎",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "171202",
+                "sub_route_name": "莿桐崎發車(小黃公車)"
+            }
+        ]
+    },
+    {
+        "route_id": "1713",
+        "route_name": "綠2-1",
+        "type": "綠線",
+        "departure": "善化轉運站",
+        "destination": "新化",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "171302",
+                "sub_route_name": "往善化轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1714",
+        "route_name": "綠12-1",
+        "type": "綠線",
+        "departure": "左鎮",
+        "destination": "南化",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "171402",
+                "sub_route_name": "往左鎮果菜市場"
+            },
+            {
+                "sub_route_id": "171412",
+                "sub_route_name": "往左鎮果菜市場[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1715",
+        "route_name": "綠12-2",
+        "type": "綠線",
+        "departure": "左鎮",
+        "destination": "厚德紫竹寺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "171502",
+                "sub_route_name": "往左鎮果菜市場"
+            },
+            {
+                "sub_route_id": "171512",
+                "sub_route_name": "往左鎮果菜市場[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1716",
+        "route_name": "綠30-1",
+        "type": "綠線",
+        "departure": "左鎮",
+        "destination": "澄山心理園區",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1717",
+        "route_name": "黃2-1",
+        "type": "黃線",
+        "departure": "林鳳營火車站",
+        "destination": "菁埔里菁埔寮",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1802",
+        "route_name": "黃6-1 農村樂活公車",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "菁寮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "150622",
+                "sub_route_name": "菁寮往白河站"
+            }
+        ]
+    },
+    {
+        "route_id": "1805",
+        "route_name": "黃12-2 關子嶺假日環狀公車",
+        "type": "黃線",
+        "departure": "關子嶺",
+        "destination": "假日公車",
+        "direction_type": "loop",
+        "sub_routes": [
+            {
+                "sub_route_id": "151221",
+                "sub_route_name": "環線"
+            }
+        ]
+    },
+    {
+        "route_id": "1807",
+        "route_name": "橘10-1",
+        "type": "橘線",
+        "departure": "麻豆",
+        "destination": "六甲",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "180702",
+                "sub_route_name": "往新樓醫院(小黃公車)"
+            },
+            {
+                "sub_route_id": "180712",
+                "sub_route_name": "往新樓醫院(小黃公車)[僅供預約]"
+            },
+            {
+                "sub_route_id": "149032",
+                "sub_route_name": "往新樓醫院(小黃公車)[延曾文市政願景園區]"
+            }
+        ]
+    },
+    {
+        "route_id": "1808",
+        "route_name": "橘4-1",
+        "type": "橘線",
+        "departure": "善化轉運站",
+        "destination": "六甲",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140412",
+                "sub_route_name": "往善化轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1809",
+        "route_name": "黃11-1 李子園勵學公車",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "東原國中",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151112",
+                "sub_route_name": "東原國中往白河"
+            }
+        ]
+    },
+    {
+        "route_id": "1810",
+        "route_name": "棕3-1",
+        "type": "棕線",
+        "departure": "新營",
+        "destination": "伽藍廟",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "181002",
+                "sub_route_name": "往新營(小黃公車)"
+            },
+            {
+                "sub_route_id": "181012",
+                "sub_route_name": "往新營(小黃公車)[僅供預約]"
+            }
+        ]
+    },
+    {
+        "route_id": "1813",
+        "route_name": "黃11-2",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "橫路休息站",
+        "direction_type": "round_trip",
+        "sub_routes": []
+    },
+    {
+        "route_id": "1814",
+        "route_name": "橘11-1",
+        "type": "橘線",
+        "departure": "麻豆、下營",
+        "destination": "臺南轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "141132",
+                "sub_route_name": "往麻豆"
+            },
+            {
+                "sub_route_id": "141142",
+                "sub_route_name": "往下營公所"
+            },
+            {
+                "sub_route_id": "141152",
+                "sub_route_name": "往麻豆[經成大醫院]"
+            }
+        ]
+    },
+    {
+        "route_id": "1815",
+        "route_name": "黃16-1",
+        "type": "黃線",
+        "departure": "白河",
+        "destination": "高鐵嘉義站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151612",
+                "sub_route_name": "往白河"
+            }
+        ]
+    },
+    {
+        "route_id": "1816",
+        "route_name": "橘9-1",
+        "type": "橘線",
+        "departure": "佳里",
+        "destination": "高鐵嘉義站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "140922",
+                "sub_route_name": "往佳里"
+            },
+            {
+                "sub_route_id": "140932",
+                "sub_route_name": "高鐵嘉義站往麻豆轉運站"
+            }
+        ]
+    },
+    {
+        "route_id": "1821",
+        "route_name": "東山咖啡線",
+        "type": "觀光公車",
+        "departure": "關子嶺",
+        "destination": "橫路休息站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "151332",
+                "sub_route_name": "往關子嶺站"
+            }
+        ]
+    },
+    {
+        "route_id": "1822",
+        "route_name": "梅嶺線",
+        "type": "觀光公車",
+        "departure": "玉井",
+        "destination": "梅嶺",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "112212",
+                "sub_route_name": "往玉井"
+            }
+        ]
+    },
+    {
+        "route_id": "1824",
+        "route_name": "168 虎埤老街線",
+        "type": "觀光公車",
+        "departure": "新市火車站",
+        "destination": "大坑休閒農場",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "182402",
+                "sub_route_name": "往新市火車站"
+            }
+        ]
+    },
+    {
+        "route_id": "1901",
+        "route_name": "雙層巴士",
+        "type": "雙層巴士",
+        "departure": "臺南火車站(成功路A)",
+        "destination": "臺南火車站(成功路A)",
+        "direction_type": "loop",
+        "sub_routes": [
+            {
+                "sub_route_id": "190101",
+                "sub_route_name": "環線"
+            }
+        ]
+    },
+    {
+        "route_id": "2101",
+        "route_name": "101路(原1路)",
+        "type": "都會公車",
+        "departure": "成大醫院、府城客運",
+        "destination": "茄萣",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "210102",
+                "sub_route_name": "往成大醫院(小東路)"
+            },
+            {
+                "sub_route_id": "210104",
+                "sub_route_name": "往府城汽車客運公司"
+            },
+            {
+                "sub_route_id": "210106",
+                "sub_route_name": "往成大醫院(小東路)[繞南寧高中]"
+            },
+            {
+                "sub_route_id": "210108",
+                "sub_route_name": "往府城汽車客運公司[繞南寧高中]"
+            }
+        ]
+    },
+    {
+        "route_id": "2102",
+        "route_name": "102路(原2路)",
+        "type": "都會公車",
+        "departure": "崑山科大",
+        "destination": "安平",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "210202",
+                "sub_route_name": "安平發車"
+            },
+            {
+                "sub_route_id": "210212",
+                "sub_route_name": "三鯤鯓發車"
+            },
+            {
+                "sub_route_id": "210222",
+                "sub_route_name": "四草發車"
+            }
+        ]
+    },
+    {
+        "route_id": "2103",
+        "route_name": "103路(原3路)",
+        "type": "都會公車",
+        "departure": "鹿耳門聖母廟",
+        "destination": "後壁厝",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "210302",
+                "sub_route_name": "鉅全公司發車"
+            },
+            {
+                "sub_route_id": "210312",
+                "sub_route_name": "統聯客運永康站發車"
+            },
+            {
+                "sub_route_id": "210322",
+                "sub_route_name": "臺南火車站發車"
+            },
+            {
+                "sub_route_id": "210332",
+                "sub_route_name": "往臺南火車站[繞中華醫事科大]"
+            },
+            {
+                "sub_route_id": "210342",
+                "sub_route_name": "後壁厝發車[繞中華醫事科大]"
+            }
+        ]
+    },
+    {
+        "route_id": "2107",
+        "route_name": "107路",
+        "type": "都會公車",
+        "departure": "永康火車站",
+        "destination": "地方法院",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "210702",
+                "sub_route_name": "健康新路口發車"
+            }
+        ]
+    },
+    {
+        "route_id": "2901",
+        "route_name": "901路",
+        "type": "厝邊公車",
+        "departure": "府城汽車客運公司",
+        "destination": "克樺社區",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "290102",
+                "sub_route_name": "克樺社區發車"
+            },
+            {
+                "sub_route_id": "290112",
+                "sub_route_name": "克樺社區發車(9人小巴)"
+            }
+        ]
+    },
+    {
+        "route_id": "2902",
+        "route_name": "902路",
+        "type": "厝邊公車",
+        "departure": "府城汽車客運公司",
+        "destination": "大成路口",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "290202",
+                "sub_route_name": "大成路口發車"
+            }
+        ]
+    },
+    {
+        "route_id": "2904",
+        "route_name": "904路",
+        "type": "厝邊公車",
+        "departure": "永康轉運站",
+        "destination": "鹿耳門天后宮",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "290402",
+                "sub_route_name": "鹿耳門天后宮發車"
+            },
+            {
+                "sub_route_id": "290411",
+                "sub_route_name": "四草發車"
+            }
+        ]
+    },
+    {
+        "route_id": "2905",
+        "route_name": "905路",
+        "type": "厝邊公車",
+        "departure": "烏竹三千宮",
+        "destination": "鹿耳門聖母廟",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "290502",
+                "sub_route_name": "鹿耳門聖母廟發車"
+            },
+            {
+                "sub_route_id": "290512",
+                "sub_route_name": "鹿耳門聖母廟發車(9人小巴)"
+            }
+        ]
+    },
+    {
+        "route_id": "9111",
+        "route_name": "111 台南小港機場巴士",
+        "type": "觀光公車",
+        "departure": "小西門(西門路)",
+        "destination": "高雄國際航空站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "911102",
+                "sub_route_name": "小港機場發車"
+            },
+            {
+                "sub_route_id": "911104",
+                "sub_route_name": "小港機場發車[繞中華東路、平實三街口]"
+            }
+        ]
+    },
+    {
+        "route_id": "10019",
+        "route_name": "19路",
+        "type": "市區公車",
+        "departure": "原住民文化會館",
+        "destination": "大灣高中",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "100191",
+                "sub_route_name": "大灣往原民會館"
+            },
+            {
+                "sub_route_id": "100197",
+                "sub_route_name": "大灣往臺南海事"
+            }
+        ]
+    },
+    {
+        "route_id": "10021",
+        "route_name": "21路",
+        "type": "市區公車",
+        "departure": "臺南火車站",
+        "destination": "永康工業區",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "100211",
+                "sub_route_name": "往火車站"
+            },
+            {
+                "sub_route_id": "100213",
+                "sub_route_name": "往火車站[繞奇美醫院](9人小巴)"
+            }
+        ]
+    },
+    {
+        "route_id": "10161",
+        "route_name": "18路",
+        "type": "市區公車",
+        "departure": "大成國中",
+        "destination": "和順轉運站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101613",
+                "sub_route_name": "和順轉運站往大成國中"
+            },
+            {
+                "sub_route_id": "101615",
+                "sub_route_name": "和順轉運站往大成國中[繞北安路延國民路]"
+            },
+            {
+                "sub_route_id": "101619",
+                "sub_route_name": "和順轉運站往國民路"
+            },
+            {
+                "sub_route_id": "101761",
+                "sub_route_name": "和順轉運站往大成國中[繞北安路]"
+            }
+        ]
+    },
+    {
+        "route_id": "10162",
+        "route_name": "2路",
+        "type": "市區公車",
+        "departure": "崑山科大",
+        "destination": "安平",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101624",
+                "sub_route_name": "白鷺灣社區發車"
+            },
+            {
+                "sub_route_id": "101627",
+                "sub_route_name": "四草發車"
+            },
+            {
+                "sub_route_id": "101723",
+                "sub_route_name": "三鯤鯓發車"
+            },
+            {
+                "sub_route_id": "101727",
+                "sub_route_name": "白鷺灣社區發車[繞復華里]"
+            },
+            {
+                "sub_route_id": "101729",
+                "sub_route_name": "三鯤鯓發車[崇義社區折返]"
+            }
+        ]
+    },
+    {
+        "route_id": "10164",
+        "route_name": "5路",
+        "type": "市區公車",
+        "departure": "和順轉運站",
+        "destination": "市立醫院、大甲里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101641",
+                "sub_route_name": "市立醫院發車"
+            },
+            {
+                "sub_route_id": "101741",
+                "sub_route_name": "大甲里發車"
+            }
+        ]
+    },
+    {
+        "route_id": "10165",
+        "route_name": "6路",
+        "type": "市區公車",
+        "departure": "仁德轉運站",
+        "destination": "龍崗國小",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101653",
+                "sub_route_name": "龍崗國小往仁德轉運站"
+            },
+            {
+                "sub_route_id": "101657",
+                "sub_route_name": "龍崗國小往統聯客運"
+            },
+            {
+                "sub_route_id": "101659",
+                "sub_route_name": "龍崗國小往臺南火車站"
+            }
+        ]
+    },
+    {
+        "route_id": "10166",
+        "route_name": "7路",
+        "type": "市區公車",
+        "departure": "公園北路",
+        "destination": "台糖安南學苑",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101661",
+                "sub_route_name": "往公園北路"
+            },
+            {
+                "sub_route_id": "101665",
+                "sub_route_name": "往公園北路[不經南天宮]"
+            }
+        ]
+    },
+    {
+        "route_id": "10169",
+        "route_name": "11路",
+        "type": "市區公車",
+        "departure": "大成路口",
+        "destination": "城西里",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101691",
+                "sub_route_name": "往大成路口"
+            },
+            {
+                "sub_route_id": "101693",
+                "sub_route_name": "往火車站"
+            }
+        ]
+    },
+    {
+        "route_id": "10170",
+        "route_name": "14路",
+        "type": "市區公車",
+        "departure": "台南二中",
+        "destination": "慈濟高中",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "101701",
+                "sub_route_name": "往台南二中"
+            },
+            {
+                "sub_route_id": "101703",
+                "sub_route_name": "往台南二中(9人小巴)"
+            }
+        ]
+    },
+    {
+        "route_id": "10262",
+        "route_name": "H31",
+        "type": "高鐵接駁車",
+        "departure": "市政府",
+        "destination": "高鐵台南站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "102621",
+                "sub_route_name": "高鐵台南站發車"
+            },
+            {
+                "sub_route_id": "102623",
+                "sub_route_name": "高鐵台南站發車[不經台86線]"
+            }
+        ]
+    },
+    {
+        "route_id": "10265",
+        "route_name": "62路",
+        "type": "市區公車",
+        "departure": "奇美醫院",
+        "destination": "高鐵台南站",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "102651",
+                "sub_route_name": "往奇美醫院"
+            },
+            {
+                "sub_route_id": "102653",
+                "sub_route_name": "往桂田酒店"
+            },
+            {
+                "sub_route_id": "102655",
+                "sub_route_name": "往奇美醫院[繞六甲里、沙崙國際高中]"
+            }
+        ]
+    },
+    {
+        "route_id": "10450",
+        "route_name": "0左(環狀線)",
+        "type": "市區公車",
+        "departure": "臺南火車站(成功路A)",
+        "destination": "臺南火車站(成功路A)",
+        "direction_type": "loop",
+        "sub_routes": [
+            {
+                "sub_route_id": "104500",
+                "sub_route_name": "環線"
+            }
+        ]
+    },
+    {
+        "route_id": "10451",
+        "route_name": "0右(環狀線)",
+        "type": "市區公車",
+        "departure": "臺南火車站(成功路B)",
+        "destination": "臺南火車站(成功路B)",
+        "direction_type": "loop",
+        "sub_routes": [
+            {
+                "sub_route_id": "104510",
+                "sub_route_name": "環線"
+            }
+        ]
+    },
+    {
+        "route_id": "10452",
+        "route_name": "15路",
+        "type": "市區公車",
+        "departure": "臺南市立圖書館",
+        "destination": "大成路口",
+        "direction_type": "round_trip",
+        "sub_routes": [
+            {
+                "sub_route_id": "104525",
+                "sub_route_name": "往臺南市立圖書館"
+            },
+            {
+                "sub_route_id": "104523",
+                "sub_route_name": "往奇美醫院"
+            }
+        ]
+    }
+]
